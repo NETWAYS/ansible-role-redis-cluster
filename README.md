@@ -13,6 +13,12 @@ You can use the [ca role](https://github.com/NETWAYS/ansible-role-ca), if you wa
 
 ## Requirements ##
 
+On an ansible-core controller, install the collections used by this role:
+
+```sh
+ansible-galaxy collection install community.general ansible.posix
+```
+
 * policycoreutils-python-utils if SELinux is enabled.
 
 ## Variables ##
